@@ -28,16 +28,21 @@ Tools: `ffmpeg`/`ffprobe` with `drawtext`, `subtitles` and `ass` (libass). Fonts
 - Music under voice: `-filter_complex "[1:a]volume=0.15[m];[0:a][m]amix=inputs=2:duration=first"`
 - Final export for Instagram: H.264 High, `-pix_fmt yuv420p -r 30 -b:v 8M -c:a aac -b:a 192k -ar 48000 -movflags +faststart`, 1080x1920, ≤ 90 s.
 
-## Safe zones (Reels)
+## Safe zones (Reels, 1080x1920)
 Keep key text between ~250 px from top and ~420 px from bottom; avoid the right 140 px (buttons).
 
 ## Delivery
 Send the final file to the user with SendUserFile (and upload to Google Drive if they ask). Don't commit videos to git.
 
-## Lessons from reference reels (keep applying)
-- **Screen placement** (from a creator-advice reel): put the eyes on the upper-third line; title/hook text sits just above the head; captions sit at chest height in the centre. Never put text at the very top, the bottom ~20% (username + description) or the right edge (buttons).
-- **Captions**: 1–3 words at a time, synced to speech, white with dark shadow; highlight key words (e.g. red, or a coloured box).
-- **Fixed hook title** at the top for the whole video, 1–2 lines, in a black rounded box, stating the promise ("Make X do Y").
-- **Talking first frame**: no silent intro; the hook starts at 0 s.
-- **Screen-recording format**: screen capture full frame, creator cut out small in a bottom corner, still talking; cuts every ~2–4 s.
-- **CTA "Comment WORD for the guide"** drives comments (870 comments vs 1.1k likes on one reel). End with a big one-word card.
+
+## HOUSE RULES — apply to EVERY reel (mandatory, set by the user)
+Check each one before delivering; if a rule can't be met, say so.
+1. **Hook at 0 s**: no silent or empty intro. First frame already talking / something happening.
+2. **Fixed hook title** at the top for the whole video: 1–2 lines stating the promise, white text in a black rounded box, sitting just above the head (not glued to the top edge).
+3. **Framing**: eyes on the upper-third line.
+4. **Captions**: 1–3 words at a time synced to speech, centred at chest height, white with dark shadow; key words highlighted (red or coloured box).
+5. **Safe zones**: nothing important at the very top, in the bottom ~20 % (username + description) or the right edge (buttons).
+6. **Rhythm**: a cut, zoom or visual change every ~2–4 s.
+7. **Screen-recording videos**: screen full frame, the creator cut out small in a bottom corner, still talking.
+8. **CTA at the end**: "Comment WORD and I'll send you X" + a big one-word card on the last frames.
+Sources: @robertmckeaveney "Everything has a space on screen" (placement) and @jens.heitmann "Make your Claude Code learn ANY editing style" (title box, screen-recording format, comment CTA).
