@@ -33,3 +33,11 @@ Keep key text between ~250 px from top and ~420 px from bottom; avoid the right 
 
 ## Delivery
 Send the final file to the user with SendUserFile (and upload to Google Drive if they ask). Don't commit videos to git.
+
+## Lessons from reference reels (keep applying)
+- **Screen placement** (from a creator-advice reel): put the eyes on the upper-third line; title/hook text sits just above the head; captions sit at chest height in the centre. Never put text at the very top, the bottom ~20% (username + description) or the right edge (buttons).
+- **Captions**: 1–3 words at a time, synced to speech, white with dark shadow; highlight key words (e.g. red, or a coloured box).
+- **Fixed hook title** at the top for the whole video, 1–2 lines, in a black rounded box, stating the promise ("Make X do Y").
+- **Talking first frame**: no silent intro; the hook starts at 0 s.
+- **Screen-recording format**: screen capture full frame, creator cut out small in a bottom corner, still talking; cuts every ~2–4 s.
+- **CTA "Comment WORD for the guide"** drives comments (870 comments vs 1.1k likes on one reel). End with a big one-word card.
